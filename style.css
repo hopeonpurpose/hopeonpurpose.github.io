@@ -94,3 +94,11 @@ blockquote{margin:var(--s3) 0;padding-left:var(--s3);border-left:3px solid var(-
 .vid.frame figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.6rem}.vid.frame figcaption .btn{color:var(--cream)}
 /* Whole project row is one link */
 .proj{position:relative}.pb h3 a:after{content:"";position:absolute;inset:0}.pb .more{position:relative;z-index:1}.proj:hover .pb h3 a{text-decoration:underline}.pb h3 a:focus-visible{outline:none}.proj:focus-within{outline:2px solid var(--orange);outline-offset:-2px}
+
+/* Project images (added): card thumbnails, calendar trio, case study screenshots */
+.pthumb{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin-top:var(--s2);border:var(--bd);border-radius:var(--r);background:var(--cream)}
+.ptrio{display:grid;gap:8px;margin-top:var(--s2)}.ptrio img{display:block;width:100%;height:auto;border:var(--bd);border-radius:var(--r);background:var(--cream)}.ptrio .r2{display:flex;gap:8px;align-items:flex-start}.ptrio .r2 img{min-width:0}
+.ev .cb{max-width:none}.shot.frame a{display:block}.shot.frame img{width:100%;height:auto}.ev .shot.frame+.shot.frame{margin-top:var(--s3)}
+.gal{display:grid;gap:var(--s3)}.gal .shot{margin:0}.gal2{display:flex;gap:var(--s3);align-items:flex-start}.gal2>figure{min-width:0}
+@media(max-width:860px){.gal2{flex-direction:column}.gal2>figure{flex:none!important;width:100%}}
+.gal2>.shot.frame+.shot.frame{margin-top:0}
