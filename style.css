@@ -171,3 +171,14 @@ blockquote{margin:var(--s3) 0;padding-left:var(--s3);border-left:3px solid var(-
 
 /* Contact page: the form is shown in place */
 .cform{padding-top:var(--s4)}.cform h2{font:600 1.3rem/1.2 var(--sans);margin:0 0 .2rem}.cform p{margin:0 0 var(--s2)}.cform .fform{margin-top:var(--s2)}
+
+/* Footer social names under the icons */
+.foot .soc{align-items:flex-start;gap:var(--s3)}.foot .soc a{display:flex;flex-direction:column;align-items:center;gap:.4rem;width:auto;height:auto;background:none;border:0;color:var(--cream);font-size:.85rem;font-weight:500;text-decoration:none}
+.foot .soc .ic{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:var(--r)}.foot .soc a.thr .ic{background:#fff;color:#000}.foot .soc a.lin .ic{background:#0A66C2;color:#fff}
+.foot .soc svg{width:22px;height:22px;fill:currentColor}.foot .soc a.lin svg{width:26px;height:26px}.foot .soc a:hover{outline:0}.foot .soc a:hover .ic{outline:2px solid var(--lime);outline-offset:2px}.foot .soc a:hover .nm{text-decoration:underline}
+/* Privacy page: contents list beside the policy */
+.pp{display:grid;grid-template-columns:14rem minmax(0,1fr);gap:var(--s5);max-width:var(--w)}.toc{position:sticky;top:96px;align-self:start}.toclab{font:600 .85rem var(--sans);letter-spacing:.02em;color:var(--orange);margin:0 0 var(--s1)}
+.toc ul{list-style:none;padding:0;margin:0;border-left:2px solid var(--line)}.toc li{margin:0}.toc a{display:block;padding:.3rem 0 .3rem var(--s2);font-size:var(--fs-sm);text-decoration:none;color:var(--char)}.toc a:hover{color:var(--green);text-decoration:underline}
+.pbody{max-width:44rem}.pbody h2{font-size:1.5rem;margin:var(--s5) 0 var(--s1);scroll-margin-top:90px}.pbody .big+h2{margin-top:var(--s4)}.pbody h3{font:600 1.05rem var(--sans);margin:var(--s3) 0 var(--s1)}.pbody p,.pbody li{max-width:none}
+.tablewrap{overflow-x:auto;margin:var(--s2) 0}.ptable{width:100%;border-collapse:collapse;font-size:var(--fs-sm)}.ptable th{text-align:left;font-weight:600;color:var(--green)}.ptable th,.ptable td{padding:.6rem .8rem .6rem 0;border-bottom:var(--bd);vertical-align:top}
+@media(max-width:860px){.pp{grid-template-columns:minmax(0,1fr);gap:var(--s3)}.pbody{min-width:0}.toc{position:static}.ptable{min-width:32rem}}
