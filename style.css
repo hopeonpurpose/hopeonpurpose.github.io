@@ -158,8 +158,7 @@ blockquote{margin:var(--s3) 0;padding-left:var(--s3);border-left:3px solid var(-
 @media(max-width:860px){.hero2,.story{grid-template-columns:1fr}.hero2{gap:var(--s4)}.hpic{order:-1;max-width:240px;justify-self:start}.sside{border-left:0;padding-left:0;border-top:2px solid var(--orange);padding-top:var(--s3)}.pm{padding:var(--s3) var(--s2) 0}.pb,.proj:nth-child(even) .pb{padding:var(--s2) var(--s2) var(--s3)}}
 
 /* Footer: contact links, embedded form, bottom bar */
-.fconn .fl{font:600 var(--fs-sm) var(--sans);color:var(--cream);margin:var(--s3) 0 var(--s1)}
-.fform{background:var(--cream);border-radius:var(--r);padding:var(--s1) var(--s2);max-width:460px}.fform iframe{display:block;width:100%;border:0}.fform noscript a{color:var(--green)}
+.fform{max-width:720px}.fform iframe{display:block;width:100%;border:0}
 .fconn .soc{margin-top:var(--s3)}.fright a{color:var(--cream)}
 /* Services page */
 .svc{padding-top:var(--s4)}.svc-item{display:grid;grid-template-columns:minmax(0,16rem) minmax(0,1fr);gap:var(--s4);padding:var(--s4) 0;border-top:var(--bd)}.svc-item:first-child{border-top:0}
@@ -168,4 +167,7 @@ blockquote{margin:var(--s3) 0;padding-left:var(--s3);border-left:3px solid var(-
 /* Privacy page */
 .legal-page{max-width:48rem}.legal-page h2{font-size:1.4rem;margin:var(--s4) 0 var(--s1)}.legal-page p,.legal-page li{max-width:none}.legal-page ul{margin-bottom:var(--s2)}.phead .meta{margin:var(--s2) 0 0}
 @media(max-width:860px){.fgrid{grid-template-columns:1fr;gap:var(--s4)}.svc-item{grid-template-columns:1fr;gap:var(--s2)}.svc-list{columns:1}.fform{max-width:none}}
-.fform:not(.on){background:none;padding:0}.fform .ffb{color:var(--cream);font-weight:600}.svc-list li{margin:0 0 .5rem}
+.fform .ffb{color:var(--green);font-weight:600}.svc-list li{margin:0 0 .5rem}
+
+/* Contact page: the form is shown in place */
+.cform{padding-top:var(--s4)}.cform h2{font:600 1.3rem/1.2 var(--sans);margin:0 0 .2rem}.cform p{margin:0 0 var(--s2)}.cform .fform{margin-top:var(--s2)}
